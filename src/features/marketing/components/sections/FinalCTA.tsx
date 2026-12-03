@@ -115,13 +115,13 @@ export function FinalCTA() {
             </p>
 
             <div className="mt-8 space-y-3">
-              <a href="tel:+918688654432" className="group flex items-center gap-3 text-sm text-foreground hover:text-primary-glow transition-colors">
+              <a href="tel:+918121780342" className="group flex items-center gap-3 text-sm text-foreground hover:text-primary-glow transition-colors">
                 <span className="flex h-9 w-9 items-center justify-center rounded-full bg-accent/60 ring-1 ring-border">
                   <Phone className="h-4 w-4" />
                 </span>
-                +91 86886 54432
+                +91 81217 80342
               </a>
-              <a href="https://wa.me/918688654432" target="_blank" rel="noreferrer" className="group flex items-center gap-3 text-sm text-foreground hover:text-primary-glow transition-colors">
+              <a href="https://wa.me/918121780342" target="_blank" rel="noreferrer" className="group flex items-center gap-3 text-sm text-foreground hover:text-primary-glow transition-colors">
                 <span className="flex h-9 w-9 items-center justify-center rounded-full bg-accent/60 ring-1 ring-border">
                   <MessageCircle className="h-4 w-4" />
                 </span>

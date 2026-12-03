@@ -23,7 +23,7 @@ const Contact = () => {
           <div className="mx-auto mt-12 grid max-w-5xl gap-4 md:grid-cols-2 lg:grid-cols-4">
             {[
               { icon: MapPin, label: "Visit", value: "Hyderabad, Telangana" },
-              { icon: Phone, label: "Call", value: "+91 86886 54432", href: "tel:+918688654432" },
+              { icon: Phone, label: "Call", value: "+91 81217 80342", href: "tel:+918121780342" },
               { icon: Mail, label: "Email", value: "contact@adtunedigital.in", href: "mailto:contact@adtunedigital.in" },
               { icon: Clock, label: "Hours", value: "Mon–Fri, 10–6" },
             ].map((c) => (
@@ -36,7 +36,7 @@ const Contact = () => {
           </div>
 
           <div className="mx-auto mt-8 max-w-5xl">
-            <a href="https://wa.me/918688654432" target="_blank" rel="noreferrer" className="flex items-center justify-between rounded-2xl border border-border-strong bg-surface p-5 transition-colors hover:border-primary">
+            <a href="https://wa.me/918121780342" target="_blank" rel="noreferrer" className="flex items-center justify-between rounded-2xl border border-border-strong bg-surface p-5 transition-colors hover:border-primary">
               <div className="flex items-center gap-4">
                 <div className="flex h-10 w-10 items-center justify-center rounded-full bg-accent text-primary-glow">
                   <MessageCircle className="h-5 w-5" />

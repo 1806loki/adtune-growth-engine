@@ -47,7 +47,7 @@ export function Footer() {
             <div className="mb-4 text-xs tracking-caps text-muted-foreground">Get in touch</div>
             <ul className="space-y-3 text-sm text-muted-foreground">
               <li className="flex items-start gap-2.5"><MapPin className="mt-0.5 h-4 w-4 text-primary-glow shrink-0" /> Hyderabad, Telangana</li>
-              <li className="flex items-start gap-2.5"><Phone className="mt-0.5 h-4 w-4 text-primary-glow shrink-0" /> +91 86886 54432</li>
+              <li className="flex items-start gap-2.5"><Phone className="mt-0.5 h-4 w-4 text-primary-glow shrink-0" /> +91 81217 80342</li>
               <li className="flex items-start gap-2.5"><Mail className="mt-0.5 h-4 w-4 text-primary-glow shrink-0" /> contact@adtunedigital.in</li>
               <li className="flex items-start gap-2.5"><Clock className="mt-0.5 h-4 w-4 text-primary-glow shrink-0" /> Mon–Fri, 10 AM – 6 PM</li>
             </ul>

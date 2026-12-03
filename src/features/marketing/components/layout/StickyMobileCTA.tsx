@@ -26,7 +26,7 @@ export function StickyMobileCTA() {
           <Phone className="h-4 w-4" /> Book free call
         </Link>
         <a
-          href="https://wa.me/918688654432"
+          href="https://wa.me/918121780342"
           target="_blank"
           rel="noreferrer"
           aria-label="WhatsApp"

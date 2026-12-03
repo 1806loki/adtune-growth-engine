@@ -73,7 +73,7 @@ export function SeoMeta({ title, description, keywords = [], image, author }: Se
         "addressLocality": "Hyderabad",
         "addressCountry": "IN"
       },
-      "telephone": "+91 86886 54432",
+      "telephone": "+91 81217 80342",
       "email": "contact@adtunedigital.in",
       "sameAs": [
         "https://www.linkedin.com/company/adtune-digital"
